@@ -1,0 +1,20 @@
+{
+  "short_name": "الملون الذكي",
+  "name": "تطبيق الملون الذكي الاحترافي",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/fluency/192/pencils.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://img.icons8.com/fluency/512/pencils.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#6c5ce7",
+  "background_color": "#ffffff"
+}
